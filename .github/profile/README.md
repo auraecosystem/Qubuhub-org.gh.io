@@ -21,5 +21,5 @@ _Blog feed is not configured. Set the repository variable `BLOG_FEED_URL` to an 
 ## Profile maintenance
 
 <!-- LAST-UPDATED:START -->
-Last updated: 2026-12-21 13:20 UTC
+Last updated: 2026-12-28 14:38 UTC
 <!-- LAST-UPDATED:END -->
